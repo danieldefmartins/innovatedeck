@@ -65,7 +65,7 @@ export default function BlogPost() {
                 </span>
                 <span className="flex items-center gap-1.5 text-sm text-white/60">
                   <Calendar className="w-4 h-4" />
-                  {post.date}
+                  {post.updated ? `Updated ${post.updated}` : post.date}
                 </span>
                 <span className="flex items-center gap-1.5 text-sm text-white/60">
                   <Clock className="w-4 h-4" />
@@ -87,7 +87,26 @@ export default function BlogPost() {
           <div className="max-w-3xl lg:max-w-[52rem] mx-auto">
             <FadeIn>
               <article className="prose prose-lg max-w-none prose-headings:font-display prose-headings:text-foreground prose-headings:leading-tight prose-p:text-muted-foreground prose-p:leading-relaxed prose-a:text-primary prose-a:font-medium hover:prose-a:text-accent prose-strong:text-foreground prose-li:text-muted-foreground prose-blockquote:border-accent prose-blockquote:text-muted-foreground prose-img:rounded-2xl">
+                {post.shortAnswer && (
+                  <div className="not-prose mb-10 rounded-2xl border border-accent/30 bg-accent/10 p-6">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-accent mb-2">
+                      Short answer
+                    </p>
+                    <p className="text-foreground leading-relaxed">{post.shortAnswer}</p>
+                  </div>
+                )}
                 <Content />
+                {post.faqs && post.faqs.length > 0 && (
+                  <>
+                    <h2>Frequently Asked Questions</h2>
+                    {post.faqs.map((f) => (
+                      <div key={f.q}>
+                        <h3>{f.q}</h3>
+                        <p>{f.a}</p>
+                      </div>
+                    ))}
+                  </>
+                )}
               </article>
             </FadeIn>
 

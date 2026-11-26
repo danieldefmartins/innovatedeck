@@ -33,7 +33,7 @@ const urls = [
   ...["/", "/services", "/portfolio", "/about", "/contact", "/blog", "/areas", "/privacy", "/terms"].map((p) => [p, PAGES_LASTMOD]),
   ...services.map((s) => [`/services/${s.slug}`, PAGES_LASTMOD]),
   ...areas.map((a) => [`/areas/${a.slug}`, PAGES_LASTMOD]),
-  ...blogPosts.map((b) => [`/blog/${b.slug}`, b.date]),
+  ...blogPosts.map((b) => [`/blog/${b.slug}`, b.updated ?? b.date]),
 ];
 
 const xml =

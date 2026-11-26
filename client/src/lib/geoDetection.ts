@@ -17,6 +17,7 @@ const CITY_TO_AREA: Record<string, string> = {
   plymouth: "south-shore", marshfield: "south-shore", cohasset: "south-shore",
   norwell: "south-shore", hanover: "south-shore", weymouth: "south-shore",
   braintree: "south-shore", rockland: "south-shore", abington: "south-shore",
+  "new bedford": "south-shore", dartmouth: "south-shore", fairhaven: "south-shore",
 
   // Cape Cod
   barnstable: "cape-cod", falmouth: "cape-cod", chatham: "cape-cod",
@@ -65,7 +66,7 @@ const CITY_TO_AREA: Record<string, string> = {
   kittery: "southern-maine", scarborough: "southern-maine",
   "cape elizabeth": "southern-maine", saco: "southern-maine",
   biddeford: "southern-maine", "old orchard beach": "southern-maine",
-  wells: "southern-maine", ogunquit: "southern-maine",
+  wells: "southern-maine", ogunquit: "southern-maine", kennebunkport: "southern-maine",
 };
 
 const REGION_TO_AREA: Record<string, string> = {
@@ -79,6 +80,10 @@ const REGION_TO_AREA: Record<string, string> = {
 export async function detectGeoLocation(): Promise<string | null> {
   const stored = sessionStorage.getItem("geo_location_code");
   if (stored) return stored;
+  // One lookup per browser session, even when it fails or finds no area:
+  // the free IP service rate-limits (429), so never retry on every page view.
+  if (sessionStorage.getItem("geo_checked")) return null;
+  sessionStorage.setItem("geo_checked", "1");
 
   try {
     const res = await fetch("https://ipapi.co/json/");

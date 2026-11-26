@@ -63,6 +63,9 @@ export const BLOG_IMAGES: Record<string, string> = {
   "deck-permit-massachusetts": "/images/portfolio/deck-55.jpeg",        // Elevated deck construction
   "best-deck-materials-new-england": "/images/portfolio/deck-90.jpg",   // Ipe herringbone detail
   "deck-design-ideas-small-backyards": "/images/portfolio/deck-65.jpeg", // Gray composite, cable railings
+  "composite-decking-maine-coast": "/images/portfolio/deck-80.jpeg",   // Gray composite on coastal property
+  "deck-repair-or-replace": "/images/portfolio/deck-20.jpg",           // Wood deck, work in progress
+  "pool-deck-new-hampshire": "/images/portfolio/deck-30.jpg",          // Deck overlooking pool
 };
 
 // ---------------------------------------------------------------------------

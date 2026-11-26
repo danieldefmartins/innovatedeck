@@ -65,9 +65,9 @@ const staticOG: Record<string, Meta> = {
 };
 
 staticOG["/"] = {
-  title: "Innovate Deck | Deck Builders in MA, NH, RI & Southern Maine",
+  title: "Composite & Wood Decks in MA, NH, RI & ME | Innovate Deck",
   description:
-    "Custom composite and wood decks, deck repair, railings, porches and pergolas across MA, NH, RI and Southern Maine. Free estimates.",
+    "Custom composite, PVC and wood decks, pool decks, deck repair, railings, porches and pergolas across MA, NH, RI and Southern Maine. Free estimates.",
 };
 staticOG["/areas"] = {
   title: "Areas We Serve | Deck Builders in MA, NH, RI & ME | Innovate Deck",
@@ -194,12 +194,25 @@ export function seoFor(rawPath: string): RouteSeo {
             headline: b.title,
             description: b.metaDescription,
             datePublished: b.date,
-            dateModified: b.date,
+            dateModified: b.updated ?? b.date,
             image: OG_IMAGE,
             mainEntityOfPage: `${SITE_URL}${path}`,
             author: { "@type": "Organization", name: COMPANY.name, url: `${SITE_URL}/` },
             publisher: { "@id": `${SITE_URL}/#business` },
           },
+          ...(b.faqs && b.faqs.length > 0
+            ? [
+                {
+                  "@context": "https://schema.org",
+                  "@type": "FAQPage",
+                  mainEntity: b.faqs.map((f) => ({
+                    "@type": "Question",
+                    name: f.q,
+                    acceptedAnswer: { "@type": "Answer", text: f.a },
+                  })),
+                },
+              ]
+            : []),
         ],
       };
   }

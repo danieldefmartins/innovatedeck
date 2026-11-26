@@ -99,14 +99,17 @@ export const areas: Area[] = [
       "Braintree",
       "Quincy",
       "Hull",
+      "New Bedford",
+      "Dartmouth",
+      "Fairhaven",
     ],
     zipCodes: ["02043", "02066", "02332", "02360", "02050", "02025", "02061", "02339", "02188", "02184"],
     localContent:
-      "The South Shore's beautiful coastline and established residential neighborhoods make outdoor living a cornerstone of the lifestyle here. Homeowners in towns like Hingham, Cohasset, and Duxbury often have properties with stunning ocean or marsh views that a well-designed deck can frame perfectly -- cable railings and glass panel systems are particularly popular for preserving these sightlines. South Shore communities are exposed to powerful nor'easters that bring driving rain, heavy snow, and strong winds off the Atlantic, so structural engineering and material selection are critical. We use hurricane-rated connectors, specify footings that extend below the frost line (typically 48 inches in this area), and recommend composite or ipe decking for maximum weather resistance. Inland towns like Hanover, Norwell, and Braintree offer larger lots that lend themselves to expansive multi-level decks with built-in outdoor kitchens, fire pits, and pergolas. No matter where you are on the South Shore, we deliver decks built for this environment.",
+      "The South Shore's beautiful coastline and established residential neighborhoods make outdoor living a cornerstone of the lifestyle here. Homeowners in towns like Hingham, Cohasset, and Duxbury often have properties with stunning ocean or marsh views that a well-designed deck can frame perfectly -- cable railings and glass panel systems are particularly popular for preserving these sightlines. South Shore communities are exposed to powerful nor'easters that bring driving rain, heavy snow, and strong winds off the Atlantic, so structural engineering and material selection are critical. We use hurricane-rated connectors, specify footings that extend below the frost line (typically 48 inches in this area), and recommend composite or ipe decking for maximum weather resistance. Inland towns like Hanover, Norwell, and Braintree offer larger lots that lend themselves to expansive multi-level decks with built-in outdoor kitchens, fire pits, and pergolas. Further down the coast, waterfront homes in New Bedford, Dartmouth and Fairhaven face the same salt air and wind off Buzzards Bay, and we build them with the same coastal-grade boards, stainless fasteners and frost-depth footings. No matter where you are on the South Shore or South Coast, we deliver decks built for this environment.",
     nearbyAreas: ["boston", "cape-cod", "metrowest"],
-    metaTitle: "Deck Builders on the South Shore, MA | Hingham, Scituate, Plymouth | Innovate Deck",
+    metaTitle: "Deck Builders: South Shore & New Bedford, MA | Innovate Deck",
     metaDescription:
-      "South Shore MA deck builder serving Hingham, Scituate, Duxbury, Plymouth & more. Custom composite & wood decks engineered for coastal New England. Free consultations.",
+      "Deck builder for the South Shore and South Coast: Hingham, Scituate, Plymouth, New Bedford, Dartmouth. Composite and wood decks built for the coast.",
   },
   {
     slug: "cape-cod",
@@ -250,14 +253,16 @@ export const areas: Area[] = [
       "Derry",
       "Salem NH",
       "Londonderry",
+      "Merrimack",
+      "Bedford",
     ],
     zipCodes: ["03101", "03060", "03301", "03801", "03820", "03867", "03431", "03246", "03766", "03038"],
     localContent:
-      "New Hampshire's breathtaking landscapes -- from the seacoast to the Lakes Region to the White Mountains foothills -- make outdoor living an essential part of the Granite State lifestyle. NH homeowners face some of the most demanding weather conditions in the Northeast: average snowfall ranges from 60 inches in the southern tier to over 100 inches in the north, and winter temperatures regularly plunge below zero. We engineer every New Hampshire deck for these extremes, specifying frost-depth footings (48-60 inches depending on location), heavy-duty snow load ratings, and materials with superior freeze-thaw resistance. New Hampshire's building code is adopted at the state level but enforced locally, and requirements can vary significantly between municipalities. Many NH towns also have wetland buffer zones, shoreland protection requirements, and conservation district regulations that affect deck placement and design. We work with building departments across the state to ensure full compliance. New Hampshire's no-sales-tax advantage also means your decking materials cost less here than in Massachusetts, making it an excellent value.",
+      "New Hampshire's breathtaking landscapes -- from the seacoast to the Lakes Region to the White Mountains foothills -- make outdoor living an essential part of the Granite State lifestyle. NH homeowners face some of the most demanding weather conditions in the Northeast: average snowfall ranges from 60 inches in the southern tier to over 100 inches in the north, and winter temperatures regularly plunge below zero. We engineer every New Hampshire deck for these extremes, specifying frost-depth footings (48-60 inches depending on location), heavy-duty snow load ratings, and materials with superior freeze-thaw resistance. New Hampshire's building code is adopted at the state level but enforced locally, and requirements can vary significantly between municipalities. Many NH towns also have wetland buffer zones, shoreland protection requirements, and conservation district regulations that affect deck placement and design. We work with building departments across the state to ensure full compliance. New Hampshire's no-sales-tax advantage also means your decking materials cost less here than in Massachusetts, making it an excellent value. We also build pool decks: decks built level with above-ground pools, raised decks overlooking in-ground pools, and gated stairs and railings planned as part of the pool barrier.",
     nearbyAreas: ["seacoast-nh", "merrimack-valley", "southern-maine"],
-    metaTitle: "Deck Builders in New Hampshire | Manchester, Nashua, Concord | Innovate Deck",
+    metaTitle: "Deck & Pool Deck Builders in New Hampshire | Innovate Deck",
     metaDescription:
-      "New Hampshire's premier deck builder. Custom decks, pergolas, and outdoor living in Manchester, Nashua, Concord & the Lakes Region. Built for NH weather. Free estimates.",
+      "Custom decks and pool decks in New Hampshire: Manchester, Nashua, Merrimack, Concord and the Lakes Region. Composite and wood, built for NH winters.",
   },
   {
     slug: "seacoast-nh",
@@ -322,7 +327,7 @@ export const areas: Area[] = [
     name: "Southern Maine",
     state: "ME",
     phoneKey: "SOUTHERN_MAINE",
-    headline: "Deck Builders in Southern Maine",
+    headline: "Composite & Wood Deck Builders in Southern Maine",
     description:
       "Southern Maine's stunning coastline and charming communities are the perfect setting for outdoor living. Innovate Deck builds custom decks, porches, and pergolas for homeowners from Kittery to Portland and beyond, engineered for Maine's rugged four-season climate.",
     heroGradient: "linear-gradient(135deg, #1B4D3E 0%, #2E8B57 50%, #B8860B 100%)",
@@ -342,11 +347,11 @@ export const areas: Area[] = [
     ],
     zipCodes: ["04101", "04043", "03909", "03904", "04074", "04107", "04105", "04072", "04005", "04064"],
     localContent:
-      "Southern Maine combines dramatic Atlantic coastline, picturesque villages, and a thriving food and culture scene that draws both year-round residents and seasonal homeowners who demand exceptional outdoor living spaces. Portland's neighborhoods -- from the West End to Munjoy Hill -- feature compact urban lots where rooftop decks and multi-level rear-yard platforms maximize every square foot of outdoor space. Coastal communities like Kennebunk, Kennebunkport, Cape Elizabeth, and York offer waterfront and ocean-view properties where deck design must frame spectacular scenery while withstanding relentless marine exposure. Maine's climate is the most demanding in our service area: the southern coast averages 65-75 inches of snowfall, and winter temperatures regularly dip below zero. We engineer every Maine deck for heavy snow loads, deep frost lines (minimum 48 inches), and extreme freeze-thaw cycling. Maine's Shoreland Zoning Act regulates construction within 250 feet of coastal wetlands, rivers, and significant water bodies, adding important environmental considerations to deck projects near the water. We work closely with local code enforcement officers and conservation commissions across Southern Maine to ensure every project meets all applicable state and local regulations.",
+      "Southern Maine combines dramatic Atlantic coastline, picturesque villages, and a thriving food and culture scene that draws both year-round residents and seasonal homeowners who demand exceptional outdoor living spaces. Portland's neighborhoods -- from the West End to Munjoy Hill -- feature compact urban lots where rooftop decks and multi-level rear-yard platforms maximize every square foot of outdoor space. Coastal communities like Kennebunk, Kennebunkport, Cape Elizabeth, and York offer waterfront and ocean-view properties where deck design must frame spectacular scenery while withstanding relentless marine exposure. Maine's climate is the most demanding in our service area: the southern coast averages 65-75 inches of snowfall, and winter temperatures regularly dip below zero. We engineer every Maine deck for heavy snow loads, deep frost lines (minimum 48 inches), and extreme freeze-thaw cycling. Maine's Shoreland Zoning Act regulates construction within 250 feet of coastal wetlands, rivers, and significant water bodies, adding important environmental considerations to deck projects near the water. We work closely with local code enforcement officers and conservation commissions across Southern Maine to ensure every project meets all applicable state and local regulations. For decks on the Maine coast we usually recommend capped composite boards such as TimberTech or Trex, or PVC boards such as Azek where the deck takes direct salt spray, fastened with stainless steel screws or hidden clips and framed with coated or stainless connectors so the hardware lasts as long as the boards.",
     nearbyAreas: ["seacoast-nh", "new-hampshire"],
-    metaTitle: "Deck Builders in Southern Maine | Portland, Kennebunk, York | Innovate Deck",
+    metaTitle: "Composite Deck Builder in Southern Maine | Innovate Deck",
     metaDescription:
-      "Southern Maine deck builder serving Portland, Kennebunk, York, Kittery & beyond. Decks engineered for Maine's coastal climate. 25+ years experience. Free estimates.",
+      "Composite, PVC and wood decks in Southern Maine: Portland, Kennebunk, Kennebunkport, York and Kittery. TimberTech, Trex and Azek boards built for the coast.",
   },
 ];
 
